@@ -302,7 +302,7 @@ Courses: Computer Graphics (6.0/6.0), Visual Computing (6.0/6.0), Computer Visio
 
 - **Shun-I Chu Zyxel Scholarship (2024):** One of two NYCU CS students selected each year for academic excellence.
 - **[NSTC Research Grant for University Students](https://www.nstc.gov.tw/folksonomy/list/2af9ad9a-1f47-450d-b5a1-2cb43de8290c?l=ch) (2024):** Undergraduate research grant from the National Science and Technology Council, Taiwan, for the project “Unbounded 3D Natural Scene Generation,” advised by Prof. Yu-Lun Liu.
-- **[Third Place, NYCU CS Undergraduate Research Competition](https://www.cs.nycu.edu.tw/storage/materials/xeXTWKdsG4IkteKZGx3lxO6WdeZv4Qi0mgaomFJr.pdf) (2024):** BEVGaussian, generating scene-level 3D Gaussians from bird’s-eye-view (BEV) images.
+- **[Honorable Mention, NYCU CS Undergraduate Research Competition](https://www.cs.nycu.edu.tw/storage/materials/xeXTWKdsG4IkteKZGx3lxO6WdeZv4Qi0mgaomFJr.pdf) (2024):** BEVGaussian, generating scene-level 3D Gaussians from bird’s-eye-view (BEV) images.
 - **Bronze Award, ICPC Asia Taoyuan Regional Contest (2022)**
 - **High School Research: Realistic Terrain Generation with GANs:** Turned height maps into realistic terrain and satellite imagery, trained on self-collected elevation and satellite data. Macronix Award, 19th Macronix Science Award (top award; the only recipient in ten years); Second Place, 60th National Primary and High School Science Fair (highest prize awarded); Fourth Prize, 2021 Taiwan International Science Fair. ([code](https://github.com/jayin92/TerrainGAN))
 
