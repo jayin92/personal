@@ -5,7 +5,7 @@ name_zh = "李杰穎"
 avatar = "images/avatar.png"
 roles = ["Ph.D. Student @ NYCU CS", "Software Engineer @ Google Pixel Camera"]
 email = "jieying.lee.jay@gmail.com"
-interests = "Robot learning, VLM agents, multimodal sensing, computer vision."
+interests = "Robot learning, multimodal sensing, VLM agents, and 3D computer vision."
 
 [[links]]
   label = "CV"
@@ -45,7 +45,7 @@ interests = "Robot learning, VLM agents, multimodal sensing, computer vision."
 
 I'm a Ph.D. student in [Computer Science](https://www.cs.nycu.edu.tw/?locale=en) at National Yang Ming Chiao Tung University (withdrawing in Jan. 2027), working with [Prof. Yu-Lun Liu](https://yulunalexliu.github.io/), and a Software Engineer on Google's Pixel Camera Team. I have also been fortunate to collaborate with [Prof. Wei-Chiu Ma](https://www.cs.cornell.edu/~weichiu/) (Cornell) on agentic visual art generation, and with [Prof. Jia-Bin Huang](https://jbhuang0604.github.io/)'s group (UMD) on 4D scene reconstruction from satellite imagery.
 
-I study how a robot's senses and past experience shape the world it perceives, its *Umwelt*, and what it chooses to do next. To study this, I work on **self-onboarding**: a robot's ability to make sense of a new sensor through its own actions and integrate it into a unified belief, without human intervention. This matters most where humans cannot teach robots, such as the deep ocean or outer space.
+In my PhD, I want to study how a robot's senses and past experience shape the world it perceives, its *Umwelt*, and what it chooses to do next. My starting point is **self-onboarding**: a robot's ability to make sense of a new sensor through its own actions and integrate it into a unified belief, without human intervention. This matters most where humans cannot teach robots, such as the deep ocean or outer space.
 
 I received my B.S. in Computer Science from National Yang Ming Chiao Tung University, with an exchange semester at ETH Zurich. My industry experience includes a full-time Software Engineer role and an internship at Google (Pixel Camera Team), and internships at Microsoft and Appier.
 
